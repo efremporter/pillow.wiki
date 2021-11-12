@@ -7,4 +7,5 @@ Pillow Live
 * Sample State
 * Frontend routes and components
 * Backend routes
-[MVP list](https://github.com/appacademy/Pillow/wiki/mvp-list)
+* [MVP list](https://github.com/appacademy/pillow/wiki/mvp-list)
+[Schema](https://github.com/appacademy/pillow/wiki/schema)
