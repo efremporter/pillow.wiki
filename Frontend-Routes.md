@@ -1,0 +1,13 @@
+1. `/`
+* `Splash`
+2. `/login`
+* `SessionForm`
+3. `/signup`
+* `SessionForm`
+4. `/home`
+* `PropertiesIndex`
+* `PropertiesIndexItem`
+5. `/properties/prop_id`
+* `PropertiesIndexItem`
+6. `/users/:userId`
+* `Likes`
