@@ -4,6 +4,6 @@ Welcome to Pillow!
 [Pillow Live](https://github.com/efremporter/pillow/wiki)
 * [MVP list](https://github.com/efremporter/pillow/wiki/MVP-List)
 * [Schema](https://github.com/efremporter/pillow/wiki/Schema)
-* [Sample State](https://github.com/appacademy/pillow/wiki/sample-state)
+* [Sample State](https://github.com/efremporter/pillow/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/appacademy/pillow/wiki/frontend-routes)
 * [Backend routes](https://github.com/appacademy/pillow/wiki/backend-routes)
