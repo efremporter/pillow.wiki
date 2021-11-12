@@ -6,4 +6,4 @@ Welcome to Pillow!
 * [Schema](https://github.com/efremporter/pillow/wiki/Schema)
 * [Sample State](https://github.com/efremporter/pillow/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/efremporter/pillow/wiki/Frontend-Routes)
-* [Backend routes](https://github.com/appacademy/pillow/wiki/backend-routes)
+* [Backend routes](https://github.com/efremporter/pillow/wiki/Backend-Routes)
