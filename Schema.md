@@ -2,8 +2,7 @@
 ## Users
 |column name    |data type|details                  |  
 |---------------|---------|-------------------------|
-|id             |integer  |not null, primary key    |  
-|username       |string   |not null, indexed, unique|   
+|id             |integer  |not null, primary key    |     
 |email          |string   |not null, indexed, unique|  
 |password_digest|string   |not null                 |  
 |session_token  |string   |not null, indexed, unique|  
@@ -17,8 +16,13 @@
 |column name|data type|details                  |  
 |-----------|---------|-------------------------|
 |id         |integer  |not null, primary key    |  
-|name       |string   |not null, indexed, unique|   
-|address    |string   |not null, indexed, unique|   
+|name       |string   |not null, indexed, unique|
+|price      |integer  |not null, indexed        |
+|bedrooms   |integer  |not null, indexed        |
+|square feet|integer  |not null, indexed        |  
+|address    |string   |not null, indexed, unique|
+|description|string   |                         |
+
 |created_at |datetime |not null                 |  
 |updated_at |datetime |not null                 |
 * index on name, unique: true
