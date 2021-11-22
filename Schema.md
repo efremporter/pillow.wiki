@@ -37,5 +37,4 @@
 |updated_at |datetime |not null                      |
 * user_id references users
 * prop_id references properties
-* index on user_id, unique: true
-* index on prop_id, unique: true
+* index on user_id and prop_id, unique: true
