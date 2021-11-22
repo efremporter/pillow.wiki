@@ -1,7 +1,7 @@
 Pillow, a Zillow clone, is a real estate platform that allows users to search for their next home.
 
 ### 1. Hosting on Heroku (11/22/2021)
-### 2. New account creation, login, demo logine (11/23/2021, 2 days)
+### 2. New account creation, login, demo login (11/23/2021, 2 days)
 * Users can sign up, sign in, sign out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (save a home, save a search)
